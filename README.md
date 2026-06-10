@@ -4,7 +4,7 @@
 
 I run large language models on my own hardware (NVIDIA DGX Spark) and write down what actually breaks, and how I fix it. No cloud, no vendor lock-in, no marketing gloss.
 
-- 📓 &nbsp;**Blog** &nbsp;·&nbsp; [sovgrid.org](https://sovgrid.org) &nbsp;—&nbsp; 140+ engineering logs on running AI at home
+- 📓 &nbsp;**Blog** &nbsp;·&nbsp; [sovgrid.org](https://sovgrid.org) &nbsp;&nbsp; 140+ engineering logs on running AI at home
 - 🟣 &nbsp;**Nostr** &nbsp;·&nbsp; [cipherfox@sovgrid.org](https://njump.me/cipherfox@sovgrid.org)
 - 📡 &nbsp;**RSS** &nbsp;·&nbsp; [sovgrid.org/rss.xml](https://sovgrid.org/rss.xml)
 - ⚡ &nbsp;**Value-for-value** &nbsp;·&nbsp; `cipherfox@rizful.com`
