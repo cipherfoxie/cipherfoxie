@@ -93,7 +93,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
   </g>
 </svg>'''
 
-(HERE / "banner.svg").write_text(svg)
+(HERE / "assets" / "banner.svg").write_text(svg)
 
 # HTML wrapper for a crisp headless-chromium screenshot
 html = ('<!doctype html><html><head><meta charset="utf-8">'
@@ -101,4 +101,9 @@ html = ('<!doctype html><html><head><meta charset="utf-8">'
         f'svg{{display:block;width:{W}px;height:{H}px}}</style></head><body>'
         + svg + '</body></html>')
 (HERE / "render.html").write_text(html)
-print("wrote banner.svg + render.html")
+print("wrote assets/banner.svg + render.html")
+
+# Render to PNG (2x for retina):
+#   chromium --headless --no-sandbox --hide-scrollbars --force-device-scale-factor=2 \
+#     --window-size=1280,400 --default-background-color=00000000 \
+#     --screenshot=assets/banner.png "file://$PWD/render.html"
